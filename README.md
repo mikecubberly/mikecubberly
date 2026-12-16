@@ -1,13 +1,19 @@
 [![Mike Cubberly, founder and GTM operator in Chicago. The No. 71 races past the skyline at sunset.](./chicago.svg)](https://mikecubberly.com/)
 
-I run [Bottle Rocket Growth](https://bottlerocketgrowth.com/) in Chicago. I build tools that help sales teams decide who to call and why today’s a good day to reach out.
+I build tools for go-to-market teams.
 
-An anchor tenant announces it’s leaving a building. That’s a good reason for a broker to call the owner. It doesn’t mean the owner wants to sell. That distinction is a big part of what I’m building with [SignalShark](https://signalshark.io/).
+I started [Bottle Rocket Growth](https://bottlerocketgrowth.com/) to help founders figure out how to grow their companies. It’s a growth agency and the parent company for a growing portfolio of GTM tools and brands.
 
-### Take a look around
+For the past three years, I’ve been doing a lot of this work alongside our clients. I’ll map out an entire market, build a list of companies that fit, or help a team book meetings before they fly out to a conference.
 
-- **[Try the event workspace](https://bottlerocketgrowth.com/events/examples/)** · Follow a sample conference audience from research through outreach to the notes a rep gets before a meeting.
-- **[Check your website](https://bottlerocketgrowth.com/free-tools/)** · Run a free audit to see how easy it is for AI search engines to find and understand your site.
-- **[Explore Bottle Rocket Racing](https://bottlerocketgrowth.com/racing/)** · See how we help race teams find sponsors. The No. 71 up top is a nod to the car that carried our logo through the streets of Chicago.
+Along the way, I’ve built a bunch of tools to do that work. Now I’m turning them into products other teams can use on their own.
 
-[More about me](https://mikecubberly.com/about)  ·  [Get in touch](https://mikecubberly.com/#contact)
+### What I’m building
+
+**[SignalShark](https://signalshark.io/)** helps sales teams figure out who to reach out to and why now. Say a company announces it’s opening a second distribution center. If you sell freight services, that’s a pretty good reason to pick up the phone.
+
+**[Event workspace](https://bottlerocketgrowth.com/events/examples/)** gives you a look at how we work a conference. Walk through a sample event from the first pass at the attendee list to the notes a rep gets before a meeting.
+
+**[Bottle Rocket Racing](https://bottlerocketgrowth.com/racing/)** is where I get to bring that work into motorsports. We help race teams find sponsors. The No. 71 up top is a nod to the car that carried our logo through the streets of Chicago.
+
+[Free growth tools](https://bottlerocketgrowth.com/free-tools/)  ·  [More about me](https://mikecubberly.com/about)  ·  [Get in touch](https://mikecubberly.com/#contact)
