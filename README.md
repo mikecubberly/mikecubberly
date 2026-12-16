@@ -1,4 +1,4 @@
-[![Mike Cubberly, founder and GTM operator in Chicago. The No. 71 carrying Bottle Rocket Growth and SignalShark logos races past the skyline at sunset.](./chicago.svg?v=2)](https://mikecubberly.com/)
+[![Mike Cubberly, founder and GTM operator in Chicago. The No. 71 carrying Bottle Rocket Growth and SignalShark logos races past the skyline at sunset.](https://raw.githubusercontent.com/mikecubberly/mikecubberly/1ce66d400356e3b70db7e4b5a477d5493e39dc67/chicago.svg)](https://mikecubberly.com/)
 
 I build tools for go-to-market teams.
 
