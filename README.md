@@ -1,16 +1,13 @@
-## Hi there 👋
+[![Mike Cubberly, founder and GTM operator in Chicago. The No. 71 races past the skyline at sunset.](./chicago.svg)](https://mikecubberly.com/)
 
-<!--
-**mikecubberly/mikecubberly** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I run [Bottle Rocket Growth](https://bottlerocketgrowth.com/) in Chicago. I build tools that help sales teams decide who to call and why today’s a good day to reach out.
 
-Here are some ideas to get you started:
+An anchor tenant announces it’s leaving a building. That’s a good reason for a broker to call the owner. It doesn’t mean the owner wants to sell. That distinction is a big part of what I’m building with [SignalShark](https://signalshark.io/).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Take a look around
+
+- **[Try the event workspace](https://bottlerocketgrowth.com/events/examples/)** · Follow a sample conference audience from research through outreach to the notes a rep gets before a meeting.
+- **[Check your website](https://bottlerocketgrowth.com/free-tools/)** · Run a free audit to see how easy it is for AI search engines to find and understand your site.
+- **[Explore Bottle Rocket Racing](https://bottlerocketgrowth.com/racing/)** · See how we help race teams find sponsors. The No. 71 up top is a nod to the car that carried our logo through the streets of Chicago.
+
+[More about me](https://mikecubberly.com/about)  ·  [Get in touch](https://mikecubberly.com/#contact)
