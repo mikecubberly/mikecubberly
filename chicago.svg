@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<title>Mike Cubberly — Chicago at speed</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#101733"/><stop offset=".56" stop-color="#443483"/><stop offset="1" stop-color="#ff826d"/></linearGradient>
+<linearGradient id="shade"><stop stop-color="#0b1226"/><stop offset=".32" stop-color="#0b1226" stop-opacity=".94"/><stop offset=".7" stop-color="#0b1226" stop-opacity="0"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffdf8c"/><stop offset="1" stop-color="#ff5362"/></linearGradient>
+<pattern id="lights" width="13" height="16" patternUnits="userSpaceOnUse"><path stroke="#8bcfff" opacity=".38" stroke-width="3" d="M2 5h4M9 13h2"/></pattern>
+<clipPath id="frame"><rect width="1200" height="320" rx="20"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="320" fill="#0b1226"/>
+<rect width="1200" height="233" fill="url(#sky)"/>
+<circle cx="944" cy="161" r="122" fill="url(#sun)"/>
+<path d="M800 118h280M800 132h280M800 148h280M800 167h280" stroke="#ed7669" stroke-width="3"/>
+<circle cx="490" cy="10" r="0.6" fill="#ffeaca" opacity=".65"/><circle cx="603" cy="57" r="1.1" fill="#ffeaca" opacity=".65"/><circle cx="716" cy="104" r="1.6" fill="#ffeaca" opacity=".65"/><circle cx="829" cy="28" r="0.6" fill="#ffeaca" opacity=".65"/><circle cx="942" cy="75" r="1.1" fill="#ffeaca" opacity=".65"/><circle cx="1055" cy="122" r="1.6" fill="#ffeaca" opacity=".65"/><circle cx="1168" cy="46" r="0.6" fill="#ffeaca" opacity=".65"/><circle cx="571" cy="93" r="1.1" fill="#ffeaca" opacity=".65"/><circle cx="684" cy="17" r="1.6" fill="#ffeaca" opacity=".65"/><circle cx="797" cy="64" r="0.6" fill="#ffeaca" opacity=".65"/><circle cx="910" cy="111" r="1.1" fill="#ffeaca" opacity=".65"/><circle cx="1023" cy="35" r="1.6" fill="#ffeaca" opacity=".65"/><circle cx="1136" cy="82" r="0.6" fill="#ffeaca" opacity=".65"/><circle cx="539" cy="129" r="1.1" fill="#ffeaca" opacity=".65"/><circle cx="652" cy="53" r="1.6" fill="#ffeaca" opacity=".65"/><circle cx="765" cy="100" r="0.6" fill="#ffeaca" opacity=".65"/><circle cx="878" cy="24" r="1.1" fill="#ffeaca" opacity=".65"/><circle cx="991" cy="71" r="1.6" fill="#ffeaca" opacity=".65"/><circle cx="1104" cy="118" r="0.6" fill="#ffeaca" opacity=".65"/><circle cx="507" cy="42" r="1.1" fill="#ffeaca" opacity=".65"/><circle cx="620" cy="89" r="1.6" fill="#ffeaca" opacity=".65"/><circle cx="733" cy="13" r="0.6" fill="#ffeaca" opacity=".65"/><circle cx="846" cy="60" r="1.1" fill="#ffeaca" opacity=".65"/><circle cx="959" cy="107" r="1.6" fill="#ffeaca" opacity=".65"/><circle cx="1072" cy="31" r="0.6" fill="#ffeaca" opacity=".65"/><circle cx="1185" cy="78" r="1.1" fill="#ffeaca" opacity=".65"/><circle cx="588" cy="125" r="1.6" fill="#ffeaca" opacity=".65"/><circle cx="701" cy="49" r="0.6" fill="#ffeaca" opacity=".65"/><circle cx="814" cy="96" r="1.1" fill="#ffeaca" opacity=".65"/><circle cx="927" cy="20" r="1.6" fill="#ffeaca" opacity=".65"/><circle cx="1040" cy="67" r="0.6" fill="#ffeaca" opacity=".65"/><circle cx="1153" cy="114" r="1.1" fill="#ffeaca" opacity=".65"/><circle cx="556" cy="38" r="1.6" fill="#ffeaca" opacity=".65"/><circle cx="669" cy="85" r="0.6" fill="#ffeaca" opacity=".65"/><circle cx="782" cy="132" r="1.1" fill="#ffeaca" opacity=".65"/><circle cx="895" cy="56" r="1.6" fill="#ffeaca" opacity=".65"/><circle cx="1008" cy="103" r="0.6" fill="#ffeaca" opacity=".65"/><circle cx="1121" cy="27" r="1.1" fill="#ffeaca" opacity=".65"/><circle cx="524" cy="74" r="1.6" fill="#ffeaca" opacity=".65"/><circle cx="637" cy="121" r="0.6" fill="#ffeaca" opacity=".65"/><circle cx="750" cy="45" r="1.1" fill="#ffeaca" opacity=".65"/><circle cx="863" cy="92" r="1.6" fill="#ffeaca" opacity=".65"/><circle cx="976" cy="16" r="0.6" fill="#ffeaca" opacity=".65"/><circle cx="1089" cy="63" r="1.1" fill="#ffeaca" opacity=".65"/><circle cx="492" cy="110" r="1.6" fill="#ffeaca" opacity=".65"/><circle cx="605" cy="34" r="0.6" fill="#ffeaca" opacity=".65"/><circle cx="718" cy="81" r="1.1" fill="#ffeaca" opacity=".65"/><circle cx="831" cy="128" r="1.6" fill="#ffeaca" opacity=".65"/>
+<path fill="#48396d" d="M480 224v-60h50v-38h27v49h29v-77h24v52h39v-29h28v52h45v-59h25v34h46v-48h24v39h18v-15h27v43h70v-16h34v-32h34v38h38v-54h46v45h33v-30h40v106Z"/>
+<g fill="#101932" stroke="#101932"><path stroke-width="3" d="M711 82V24m22 58V24m333 68V47m22 45V47M887 114V64"/>
+<path id="city" d="M450 227v-48h106v-38h33v47h20v-63h34v37h27v-52h14V87h18V66h39v52h17v64h20v-39h17v-20h18v20h12v28h26v-37h15v-21h14V95h14v38h15v46h23v-35h39v32h22v-54h19v64h18l13-102h32l14 102h14v-52h39v21h48v72Z"/></g>
+<use href="#city" fill="url(#lights)"/>
+<path d="M1053 185l42-40-34-31 28-26m16 97-46-40 33-31-26-26" stroke="#44466c" stroke-width="3" fill="none"/>
+<path d="M440 227h760v31H440z" fill="#26356a"/>
+<path d="M510 231h690m-550 9h135m-84 9h145m135-9h135m-65 9h160" stroke="#628acc" stroke-width="2"/>
+<path d="M864 231h149m-123 6h86m-107 6h80m-36 7h65" stroke="#ff9471" stroke-width="3"/>
+<rect width="1200" height="320" fill="url(#shade)"/>
+<g font-family="Arial, Helvetica, sans-serif" font-weight="bold">
+<text x="57" y="84" fill="#8ce7ef" font-size="21" letter-spacing="5">CHICAGO  /  IL</text>
+<text x="52" y="177" fill="#fff6e7" font-size="86" letter-spacing="-5">Mike Cubberly</text>
+<text x="58" y="224" fill="#d6dbf4" font-size="27">Founder  /  GTM operator</text>
+<path d="M0 279H880M1080 279h120" stroke="#ff6856" stroke-width="5"/>
+<path d="M390 289h500m180 0h130M675 269h220" stroke="#76e4ef" stroke-width="2"/>
+<g transform="translate(826 233) skewX(-10)"><path d="M4 26h44L89 4h82l41 23 61 10 10 20H9Z" fill="#fff3da"/>
+<path d="M65 26 95 9h27v17zm64 0V9h39l31 17Z" fill="#172341"/>
+<path d="M0 30h99L77 54H6zm166 24 19-23 88 8 7 15Z" fill="#ff583e"/>
+<path d="M0 20h36v6H0zm9 4h7v13H9z" fill="#11152b"/>
+<text x="112" y="54" fill="#121932" font-size="31" font-style="italic">71</text>
+<circle cx="54" cy="54" r="20" fill="#080f20" stroke="#606c86" stroke-width="2"/><circle cx="54" cy="54" r="9" fill="#8695af"/><circle cx="54" cy="54" r="5" fill="#11162d"/><circle cx="223" cy="54" r="20" fill="#080f20" stroke="#606c86" stroke-width="2"/><circle cx="223" cy="54" r="9" fill="#8695af"/><circle cx="223" cy="54" r="5" fill="#11162d"/></g></g></g></svg>
