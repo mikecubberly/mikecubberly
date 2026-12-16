@@ -6,4 +6,4 @@ For three years, I’ve built market intelligence systems, AI agents, and workfl
 
 [**SignalShark**](https://signalshark.io/) is one of those products. It detects business events in public data and matches them to a sales team’s target market and product offering.
 
-[Event workspace demo](https://bottlerocketgrowth.com/events/examples/) · [Bottle Rocket Racing](https://bottlerocketgrowth.com/racing/) · [About me](https://mikecubberly.com/about) · [Contact](https://mikecubberly.com/#contact)
+[Bottle Rocket Events](https://bottlerocketgrowth.com/events/) · [Bottle Rocket Racing](https://bottlerocketgrowth.com/racing/) · [About me](https://mikecubberly.com/about) · [Contact](https://mikecubberly.com/#contact)
